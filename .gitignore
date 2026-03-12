@@ -1,0 +1,28 @@
+DPI_Engine
+*.o
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# Log dosyaları
+*.log
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Hassas config 
+*.conf.local
+
+#Backups
+.Backups/
